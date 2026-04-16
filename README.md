@@ -170,3 +170,9 @@ Main settings are in `adc_diag.h`:
 2. Section 38.5.2
 3. Section 38.5.3
 4. Section 38.5.4
+
+## 9. Example Log
+
+![image](https://github.com/released/Sample_Project_RH850_S1_ADC_Self_Diagnostic/blob/main/log.jpg)
+
+
